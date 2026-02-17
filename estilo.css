@@ -1,0 +1,66 @@
+body{
+    margin: auto;
+}
+
+h1, h2, h3{
+    font-family: 'fredoka', Arial, sans-serif;
+}
+
+.topo{
+    padding: 15px 0;
+font-family: fredoka;
+    border-bottom: solid #ddd9d9 1px;
+}
+
+.topo p {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.largura-limitada{
+    width: 800px;
+    margin: 0 auto;
+}
+
+.banner{
+background-image:url('img/capa.jpg') ;
+min-height: 500px;
+background-size: cover;
+}
+
+.banner-conteudo{
+text-align: right;
+padding: 50px 20px;
+}
+
+.conteudo{
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 50px 20px;
+}
+
+.img-conteudo{
+width: 250px;
+height: 150px;
+}
+
+span{
+    border-left: 1px solid;
+  padding-left: 10px;
+  font-size: 20px;
+
+}
+
+.divisao{
+    padding: 50px 0;
+  text-align: center;
+  background: url('img/fundo.jpg')fixed no-repeat;
+  background-size: cover;
+}
+
+.divisao h2{
+    background-color: white;
+    border-radius: 50px;
+    max-width: 150px;
+    padding: 5px 10px;
+    margin: auto;
+}
